@@ -4,14 +4,14 @@
 ## Payment Entry
 ### Managing Screens, Batches, ARDoc, and ARTran
 #### Create a payment entry
+**You can download an example c# project for Payment Entry [here](https://github.com/CatalinaTechnology/ctDynamicsSL/tree/master/REST/Examples/accountsReceivableRESTClient)**
+
 Payment Entry requires several steps to create a payment entry:
 
 1. create the screen object
 2. update the batch and ARDoc objects for overrides you want to make
 3. create ARTran records
 4. Save the screen back to the web service
-
-**You can download an example c# project for Payment Entry [here](https://github.com/CatalinaTechnology/ctDynamicsSL/tree/master/REST/Examples/accountsReceivableRESTClient)**
 
 #### Retrieve an existing payment entry screen
 * **Description**: Retrieves an existing payment entry screen based on the batNbr passed
