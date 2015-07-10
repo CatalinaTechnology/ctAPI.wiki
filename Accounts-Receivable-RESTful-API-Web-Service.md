@@ -11,7 +11,7 @@ Payment Entry requires several steps to create a payment entry:
 3. create ARTran records
 4. Save the screen back to the web service
 
-You can download an example c# project for Payment Entry [here](https://github.com/CatalinaTechnology/ctDynamicsSL/tree/master/REST/Examples/accountsReceivableRESTClient)
+**You can download an example c# project for Payment Entry [here](https://github.com/CatalinaTechnology/ctDynamicsSL/tree/master/REST/Examples/accountsReceivableRESTClient)**
 
 #### Retrieve an existing payment entry screen
 * **Description**: Retrieves an existing payment entry screen based on the batNbr passed
