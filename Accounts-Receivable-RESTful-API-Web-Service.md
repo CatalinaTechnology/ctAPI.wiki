@@ -4,7 +4,7 @@
 ## Payment Entry
 ### Managing Screens, Batches, ARDoc, and ARTran
 #### Create a payment entry
-**You can download an example c# project for Payment Entry [here](https://github.com/CatalinaTechnology/ctDynamicsSL/tree/master/REST/Examples/accountsReceivableRESTClient)**
+**You can download an example c# project for Payment Entry [here](https://github.com/CatalinaTechnology/ctAPI/tree/master/REST/Examples/accountsReceivableRESTClient)**
 
 Payment Entry requires several steps to create a payment entry:
 
@@ -56,7 +56,7 @@ Payment Entry requires several steps to create a payment entry:
 * **Online Help**: [Help]()
 
 ### PV Lookups
-ctDynamicsSL web services also allow you to do your typical PV Lookups for certain DynamicsSL fields.
+The ctAPI web services also allow you to do your typical PV Lookups for certain DynamicsSL fields.
 #### Retrieve projects
 * **Description**: Retrieve all projects matching the partial projectID search.  The projectID is automatically wildcarded on both the left and right of the string you pass.
 * **Endpoint**: /api/accountsReceivable/paymentEntry/pvLookup/projects?projectID={projectID}
