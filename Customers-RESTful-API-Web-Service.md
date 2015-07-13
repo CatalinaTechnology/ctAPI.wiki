@@ -8,6 +8,9 @@
 * [Currncy](https://github.com/CatalinaTechnology/ctAPI/wiki/Currncy-Payload)
 * [CustClass](https://github.com/CatalinaTechnology/ctAPI/wiki/CustClass-Payload)
 * [PriceClass](https://github.com/CatalinaTechnology/ctAPI/wiki/PriceClass-payload)
+* [SubAcct](https://github.com/CatalinaTechnology/ctAPI/wiki/SubAcct-Payload)
+* [Terms](https://github.com/CatalinaTechnology/ctAPI/wiki/Terms-Payload)
+
 
 ### Customer based functions
 
