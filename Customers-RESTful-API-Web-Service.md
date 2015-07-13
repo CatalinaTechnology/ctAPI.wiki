@@ -6,6 +6,7 @@
 * [CustomerEDI](https://github.com/CatalinaTechnology/ctAPI/wiki/CustomerEDI-Payload)
 * [CustContact](https://github.com/CatalinaTechnology/ctAPI/wiki/CustContact-Payload)
 * [Currncy](https://github.com/CatalinaTechnology/ctAPI/wiki/Currncy-Payload)
+* [CustClass](https://github.com/CatalinaTechnology/ctAPI/wiki/CustClass-Payload)
 
 ### Customer based functions
 
