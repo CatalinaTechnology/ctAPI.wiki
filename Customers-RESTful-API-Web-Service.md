@@ -1,6 +1,9 @@
 ## Customers Web Service
 
 ### Payload objects
+
+The below objects define various payloads used by the customers web service.
+
 * [Address](https://github.com/CatalinaTechnology/ctAPI/wiki/Address-Payload)
 * [Customer](https://github.com/CatalinaTechnology/ctAPI/wiki/Customer-Payload)
 * [CustomerEDI](https://github.com/CatalinaTechnology/ctAPI/wiki/CustomerEDI-Payload)
