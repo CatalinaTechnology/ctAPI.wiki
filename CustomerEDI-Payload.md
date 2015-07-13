@@ -146,9 +146,9 @@
 | WeightFlg	| int	|	|
 | WholeOrdEDIDiscCode	| string	|	|
 | WidthFlg	| int	|	|
-| Crtd_DateTime { get set }	| DateTime	|	|
-| LUpd_DateTime { get set }	| DateTime	|	|
-| S4Future07 { get set }	| DateTime	|	|
-| S4Future08 { get set }	| DateTime	|	|
-| User10 { get set }	| DateTime	|	|
-| User9 { get set }	| DateTime	|	|
+| Crtd_DateTime	| DateTime	|	|
+| LUpd_DateTime	| DateTime	|	|
+| S4Future07	| DateTime	|	|
+| S4Future08	| DateTime	|	|
+| User10	| DateTime	|	|
+| User9	| DateTime	|	|
