@@ -9,7 +9,10 @@ The below objects define various payloads used by the AR web service.
 * [ARTran](https://github.com/CatalinaTechnology/ctAPI/wiki/ARTran-Payload)
 * [SNote](https://github.com/CatalinaTechnology/ctAPI/wiki/Snote-Payload)
 * [PGPROJ](https://github.com/CatalinaTechnology/ctAPI/wiki/PJPROJ-Payload)
+* [PJPENT](https://github.com/CatalinaTechnology/ctAPI/wiki/PJPENT-Payload)
 * [AR_Balances](https://github.com/CatalinaTechnology/ctAPI/wiki/AR_Balances-Payload)
+* [AcctXref](https://github.com/CatalinaTechnology/ctAPI/wiki/AcctXref-Payload)
+* [SubXRef](https://github.com/CatalinaTechnology/ctAPI/wiki/SubXref-Payload)
 
 ## Payment Entry
 ### Managing Screens, Batches, ARDoc, and ARTran
