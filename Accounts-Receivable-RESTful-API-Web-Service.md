@@ -1,5 +1,14 @@
 ## Accounts Receivable Web Service
 
+### Payload objects
+
+The below objects define various payloads used by the AR web service.
+* [ARScreen](https://github.com/CatalinaTechnology/ctAPI/wiki/AR-Screen-Payload)
+* [Batch](https://github.com/CatalinaTechnology/ctAPI/wiki/AR-Batch-Payload)
+* [ARDoc](https://github.com/CatalinaTechnology/ctAPI/wiki/ARDoc-Payload)
+* [ARTran](https://github.com/CatalinaTechnology/ctAPI/wiki/ARTran-Payload)
+* [SNote](https://github.com/CatalinaTechnology/ctAPI/wiki/Snote-Payload)
+* [PGPROJ](https://github.com/CatalinaTechnology/ctAPI/wiki/PJPROJ-Payload)
 
 ## Payment Entry
 ### Managing Screens, Batches, ARDoc, and ARTran
