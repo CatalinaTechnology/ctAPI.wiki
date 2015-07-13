@@ -1,5 +1,7 @@
 | Field Name | DataType | Description |
 |--------- | :--------- | :--------- |
+| addresses | ``address[]``  |  |
+| businessRuleViolations | ``businessRuleViolation[]`` |  |
 |AccrRevAcct	| string |	|
 |AccrRevSub	| string |	|
 |AcctNbr	| string |	|
