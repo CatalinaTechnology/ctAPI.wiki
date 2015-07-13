@@ -1,6 +1,6 @@
 ## Accounts Receivable Web Service
 
-### Payload objects
+### HTTP Request Payloads
 
 The below objects define various payloads used by the AR web service.
 * [ARScreen](https://github.com/CatalinaTechnology/ctAPI/wiki/AR-Screen-Payload)
@@ -74,19 +74,3 @@ The ctAPI web services also allow you to do your typical PV Lookups for certain 
 * **Response PayLoad**: Collection of [PJPROJ]() objects.
 * **Online Help**: [Help]()
 
-
-# HTTP Request PayLoads
-
-## PaymentEntryScreen 
-This is used to retrieve and set the payment entry screen in Dynamics SL AR.
-
-| Attribute                  | Description    | 
-| -------------------------- | :------------- | 
-| Batch                     | Batch(myBatch) | 
-
-## Batch
-Description for Batch
-
-| Attribute                  | Description    | 
-| -------------------------- | :------------- | 
-| BatNbr                     | This is the batch number for the batch | 
