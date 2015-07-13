@@ -52,7 +52,7 @@
 |LanguageID	| string |	|
 |LUpd_Prog	| string |	|
 |LUpd_User	| string |	|
-|myCustomerEDI	| ``customerEDI`` |	|
+|myCustomerEDI	| ``CustomerEDI`` |	|
 |Name	| string |	|
 |NoteId	| int |	|
 |Notes	| string |	|
