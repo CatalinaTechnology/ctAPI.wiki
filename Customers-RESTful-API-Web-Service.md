@@ -2,6 +2,7 @@
 
 ### Payload objects
 * [Address](https://github.com/CatalinaTechnology/ctAPI/wiki/Address-Payload)
+* [Customer](https://github.com/CatalinaTechnology/ctAPI/wiki/Customer-Payload)
 
 ### Customer based functions
 
