@@ -37,7 +37,7 @@
 * **Endpoint**: /api/customer/{custID}/shipToAddresses
 * **HTTP Method**: ``GET``
 * **Request PayLoad**:  No Payload
-* **Response PayLoad**: ``SOAddress`` array of addresses matching the custID
+* **Response PayLoad**: ``SOAddress``(https://github.com/CatalinaTechnology/ctAPI/wiki/Address-Payload) array of addresses matching the custID
 * **Online Help**: [Help]()
 * **Action Result**: 200 for success, everything else is an error
 
