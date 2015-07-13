@@ -1,6 +1,5 @@
 ## Customers Web Service
 
-**You can download an example c# project for Customer Maintenance [here]()**
 
 ### Customer based functions
 
