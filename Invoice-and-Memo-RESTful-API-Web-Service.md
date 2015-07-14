@@ -53,14 +53,138 @@ The below objects define various payloads used by the customers web service.
 * **Response PayLoad**: ``InvoiceAndMemo.Screen`` object returned with defaults created
 * **Online Help**: [Help]()
 
+#### Retrieve an ARSetup field
+* **Description**: Retrieve an ARSetup field given the fieldname passed
+* **Endpoint**: /api/invoiceAndMemo/arSetupValue/{fieldName}
+* **HTTP Method**: ``GET``
+* **Request PayLoad**: No payload
+* **Response PayLoad**: ``string`` object returned
+* **Online Help**: [Help]()
+
+#### Get a new invoice and memo screen object based on a template
+* **Description**: Will create an Invoice and memo screen object, filling in defaults of fields not passed in the template.  NOTE:  nothing will be saved to the database.  This is just to create an object with default values.
+will be set on fields not sent. 
+* **Endpoint**: /api/invoiceAndMemo/templates/getNewScreen
+* **HTTP Method**: ``POST``
+* **Request PayLoad**: ``InvoiceAndMemo.Screen``
+* **Response PayLoad**: ``InvoiceAndMemo.Screen`` object returned with defaults created
+* **Online Help**: [Help]()
+
+#### Get a new ARDoc object based on a template
+* **Description**: Will create an Invoice and memo ARDoc object, filling in defaults of fields not passed in the template.  NOTE:  nothing will be saved to the database.  This is just to create an object with default values.
+will be set on fields not sent. 
+* **Endpoint**: /api/invoiceAndMemo/templates/getNewARDoc
+* **HTTP Method**: ``POST``
+* **Request PayLoad**: ``ARDoc``
+* **Response PayLoad**: ``ARDoc`` object returned with defaults created
+* **Online Help**: [Help]()
+
+#### Get a new ARTran object based on a template
+* **Description**: Will create an Invoice and memo ARTran object, filling in defaults of fields not passed in the template.  NOTE:  nothing will be saved to the database.  This is just to create an object with default values.
+will be set on fields not sent. 
+* **Endpoint**: /api/invoiceAndMemo/templates/getNewARTran
+* **HTTP Method**: ``POST``
+* **Request PayLoad**: ``ARTran ``
+* **Response PayLoad**: ``ARTran `` object returned with defaults created
+* **Online Help**: [Help]()
+
+#### Get a new Batchobject based on a template
+* **Description**: Will create an Invoice and memo Batchobject, filling in defaults of fields not passed in the template.  NOTE:  nothing will be saved to the database.  This is just to create an object with default values.
+will be set on fields not sent. 
+* **Endpoint**: /api/invoiceAndMemo/templates/getNewBatch
+* **HTTP Method**: ``POST``
+* **Request PayLoad**: ``Batch``
+* **Response PayLoad**: ``Batch`` object returned with defaults created
+* **Online Help**: [Help]()
 
 
 ### PV Lookups
 
-#### Retrieve an existing ARTran given the batNbr and refNbr, and tranType
-* **Description**: Retrieves an existing Invoice and Memo screen based on the batNbr passed
+#### Retrieve existing ARTran records
+* **Description**: Retrieves existing Invoice and Memo ARTrans records given the batNbr and refNbr, and tranType
 * **Endpoint**: /api/invoiceAndMemo/ARTran?batNbr={batNbr}&refnbr={refnbr}&tranType={tranType}
 * **HTTP Method**: ``GET``
 * **Request PayLoad**: No payload
 * **Response PayLoad**: ``ARTran`` array of objects returned
 * **Online Help**: [Help]()
+
+#### Retrieve existing Batches
+* **Description**: Retrieves existing Invoice and Memo Batches given batNbr passed
+* **Endpoint**: /api/invoiceAndMemo/ARTran?batNbr={batNbr}
+* **HTTP Method**: ``GET``
+* **Request PayLoad**: No payload
+* **Response PayLoad**: ``Batch`` array of objects returned
+* **Online Help**: [Help]()
+
+
+#### Retrieve existing Customers
+* **Description**: Retrieves existing Invoice and Memo Customers given custID passed
+* **Endpoint**: /api/invoiceAndMemo/ARTran?custID={custID}
+* **HTTP Method**: ``GET``
+* **Request PayLoad**: No payload
+* **Response PayLoad**: ``customer`` array of objects returned
+* **Online Help**: [Help]()
+
+#### Retrieve existing Terms
+* **Description**: Retrieves existing Invoice and Memo Terms given termsID passed
+* **Endpoint**: /api/invoiceAndMemo/terms?termsID={termsID}
+* **HTTP Method**: ``GET``
+* **Request PayLoad**: No payload
+* **Response PayLoad**: ``Terms`` array of objects returned
+* **Online Help**: [Help]()
+
+
+#### Retrieve existing SalesPeople 
+* **Description**: Retrieves existing Invoice and Memo Salespeople given slsperID passed
+* **Endpoint**: /api/invoiceAndMemo/salesPersons?slsperID={slsperID}
+* **HTTP Method**: ``GET``
+* **Request PayLoad**: No payload
+* **Response PayLoad**: ``Salesperson`` array of objects returned
+* **Online Help**: [Help]()
+
+
+#### Retrieve existing tasks
+* **Description**: Retrieves existing Invoice and Memo Salespeople given slsperID passed
+* **Endpoint**: /api/invoiceAndMemo/tasks?projectID={projectID}&entityID={entityID}
+* **HTTP Method**: ``GET``
+* **Request PayLoad**: No payload
+* **Response PayLoad**: ``PJPENT`` array of objects returned
+* **Online Help**: [Help]()
+
+
+#### Retrieve existing taxCats
+* **Description**: Retrieves existing Invoice and Memo taxCats given CatId passed
+* **Endpoint**: /api/invoiceAndMemo/taxCats?CatId={CatId}
+* **HTTP Method**: ``GET``
+* **Request PayLoad**: No payload
+* **Response PayLoad**: ``SlsTaxCat`` array of objects returned
+* **Online Help**: [Help]()
+
+
+#### Retrieve existing taxIDs
+* **Description**: Retrieves existing Invoice and Memo taxCats given CatId passed
+* **Endpoint**: /api/invoiceAndMemo/taxIDs?taxID={taxID}
+* **HTTP Method**: ``GET``
+* **Request PayLoad**: No payload
+* **Response PayLoad**: ``SalesTax`` array of objects returned
+* **Online Help**: [Help]()
+
+
+
+#### Retrieve existing acctXrefs
+* **Description**: Retrieves existing Invoice and Memo acctXrefs given acctpassed
+* **Endpoint**: /api/invoiceAndMemo/acctXrefs?acct={acct}
+* **HTTP Method**: ``GET``
+* **Request PayLoad**: No payload
+* **Response PayLoad**: ``AcctXref`` array of objects returned
+* **Online Help**: [Help]()
+
+
+#### Retrieve existing subXrefs
+* **Description**: Retrieves existing Invoice and Memo subXrefs given sub
+* **Endpoint**: /api/invoiceAndMemo/subXrefs?sub={sub}
+* **HTTP Method**: ``GET``
+* **Request PayLoad**: No payload
+* **Response PayLoad**: ``SubXref`` array of objects returned
+* **Online Help**: [Help]()
+
