@@ -68,6 +68,15 @@ Payment Entry requires several steps to create a payment entry:
 * **Response PayLoad**: ``PaymentEntryScreen`` object returned with defaults created
 * **Online Help**: [Help]()
 
+#### Validate an existing payment entry Screen
+* **Description**: Validate the inventory screen object. NOTE: this will just validate the  ``PaymentEntryScreen`` object without saving to the database
+* **Endpoint**: /api/accountsReceivable/paymentEntry/screen/validate
+* **HTTP Method**: ``POST``
+* **Request PayLoad**: ``PaymentEntryScreen``
+* **Response PayLoad**: ``PaymentEntryScreen`` object returned with defaults created
+* **Online Help**: [Help]()
+
+
 ### PV Lookups
 PV Lookups are a way to retrieve lists of values used to fill in various fields. Each field in the PV lookup is right wildcarded. Meaning you can put a partial word in and the system will use the left most characters for a partial word search.
 
