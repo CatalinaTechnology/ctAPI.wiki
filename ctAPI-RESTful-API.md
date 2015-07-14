@@ -4,7 +4,7 @@ ctAPI has the ability to be accessed via RESTful API calls.  In order to use the
 
 ## Setup
 * [Prerequisites](https://github.com/CatalinaTechnology/ctAPI/wiki/ctAPI-RESTful-Prerequisites-and-Authentication#prerequisites)
-* [Authenticationhttps://github.com/CatalinaTechnology/ctAPI/wiki/ctAPI-RESTful-Prerequisites-and-Authentication#authentication-for-ctdynamicssl-requires-the-following)
+* [Authentication](https://github.com/CatalinaTechnology/ctAPI/wiki/ctAPI-RESTful-Prerequisites-and-Authentication#authentication-for-ctdynamicssl-requires-the-following)
 
 ## Web Services Documentation
 * [Accounts Receivable](https://github.com/CatalinaTechnology/ctDynamicsSL/wiki/Accounts-Receivable-RESTful-API-Web-Service)
