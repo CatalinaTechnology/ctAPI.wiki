@@ -1,4 +1,47 @@
 ## Inventory Web Service
+### Inventory Methods
+
+#### Retrieve the inventory screen
+* **Description**: Retrieves the inventory screen based on the invtID
+* **Endpoint**: api/Inventory/screen/{invtID}
+* **HTTP Method**: ``GET``
+* **Request PayLoad**: No Payload
+* **Response PayLoad**: ``InventoryItems.Screen[]``
+* **Online Help**: [Help]()
+
+#### Save Inventory Screen
+* **Description**: Saves a new inventory screen based on the passed InventoryItem payload
+* **Endpoint**: api/Inventory/screen
+* **HTTP Method**: ``POST``
+* **Request PayLoad**: ``InventoryItems.Screen``
+* **Response PayLoad**: ``InventoryItems.Screen``
+* **Online Help**: [Help]()
+
+#### Validate an inventory screen object.
+* **Description**: Validate the inventory screen object.  NOTE:  this will just validate the ``InventoryItems.Screen`` object without saving to the database.
+* **Endpoint**: api/Inventory/screen/validate
+* **HTTP Method**: ``POST``
+* **Request PayLoad**: ``InventoryItems.Screen``
+* **Response PayLoad**: ``InventoryItems.Screen``
+* **Online Help**: [Help]()
+
+#### Update Inventory Screen
+* **Description**: Updates an existing inventory screen based on the passed InventoryItem.Screen payload
+* **Endpoint**: api/Inventory/screen
+* **HTTP Method**: ``POST``
+* **Request PayLoad**: ``InventoryItems.Screen``
+* **Response PayLoad**: ``InventoryItems.Screen``
+* **Online Help**: [Help]()
+
+
+#### Retrieve the inventory Item
+* **Description**: Retrieves the inventory item based on the invtID  (this is used as a quick method to grab the Inventory Item without the whole screen)
+* **Endpoint**: api/Inventory/{invtID}
+* **HTTP Method**: ``GET``
+* **Request PayLoad**: No Payload
+* **Response PayLoad**: ``InventoryItem``
+* **Online Help**: [Help]()
+
 
 ### PV Lookups
 PV Lookups are a way to retrieve lists of values used to fill in various fields.  Each field in the PV lookup is right wildcarded.  Meaning you can put a partial word in and the system will use the left most characters for a partial word search.
