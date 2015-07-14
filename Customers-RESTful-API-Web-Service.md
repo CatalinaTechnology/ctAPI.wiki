@@ -168,19 +168,6 @@ The ctAPI web services also allow you to do your typical PV Lookups for certain 
 * **Action Result**: 200 for success, everything else is an error
 
 
-
-
-#### Retrieve subaccounts
-* **Description**: Retrieves all sub accounts in the system
-* **Endpoint**: /api/customer/pvLookup/subAccts
-* **HTTP Method**: ``GET``
-* **Request PayLoad**:  No Payload
-* **Response PayLoad**: ``SubAcct`` this returns an array of SubAcct objects
-* **Online Help**: [Help]()
-* **Action Result**: 200 for success, everything else is an error
-
-
-
 #### Allows you to retrieve customers by search parameters
 * **Description**: Retrieves customers based on search parameters
 * **Endpoint**: /api/customer/pvLookup/customersByParms?parms={parms}&sortBy={sortBy}
