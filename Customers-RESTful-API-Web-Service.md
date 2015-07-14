@@ -186,7 +186,7 @@ The ctAPI web services also allow you to do your typical PV Lookups for certain 
 * **Endpoint**: /api/customer/pvLookup/customersByParms?parms={parms}&sortBy={sortBy}
 * **HTTP Method**: ``GET``
 * **Request PayLoad**:  No Payload
-* **Response PayLoad**: ``SubAcct`` this returns an array of SubAcct objects
+* **Response PayLoad**: ``Customer`` this returns an array of Customer objects
 * **Online Help**: [Help]()
 * **Action Result**: 200 for success, everything else is an error
 
