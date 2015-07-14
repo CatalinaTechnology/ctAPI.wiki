@@ -1,15 +1,15 @@
-ctDynamicsSL has the ability to be accessed via RESTful API calls.
+ctAPI has the ability to be accessed via RESTful API calls.
 
 ### Prerequisites
 
-To start with ctDynamicsSL, you must have the following: 
+To start with ctAPI, you must have the following: 
 
-* Have a license to ctDynamicsSL web services
+* Have a license to ctAPI web services
 * Have the web services installed and configured to integrate to your Dynamics SL ERP system
-* APIKey:  This is an application API key your ctDynamicsSL administrator will give you
-* Secret Key:  This is a secret pass code your ctDynamicsSL administrator will give you
+* APIKey:  This is an application API key your ctAPI administrator will give you
+* Secret Key:  This is a secret pass code your ctAPI administrator will give you
 
-### Authentication for ctDynamicsSL requires the following
+### Authentication for ctAPI requires the following
 You must pass a custom HTTP Header called Authentication to the web REST API service.  This is in the form of the following information:
 
 
