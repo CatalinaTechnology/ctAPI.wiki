@@ -1,6 +1,4 @@
-ctAPI has the ability to be accessed via RESTful API calls.
-
-### Prerequisites
+## Prerequisites
 
 To start with ctAPI, you must have the following: 
 
@@ -9,7 +7,7 @@ To start with ctAPI, you must have the following:
 * APIKey:  This is an application API key your ctAPI administrator will give you
 * Secret Key:  This is a secret pass code your ctAPI administrator will give you
 
-### Authentication for ctAPI requires the following
+## Authentication for ctAPI requires the following
 You must pass a custom HTTP Header called Authentication to the web REST API service.  This is in the form of the following information:
 
 
