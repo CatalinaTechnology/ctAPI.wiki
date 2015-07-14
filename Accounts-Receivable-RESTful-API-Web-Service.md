@@ -68,7 +68,7 @@ Payment Entry requires several steps to create a payment entry:
 * **Response PayLoad**: ``PaymentEntryScreen`` object returned with defaults created
 * **Online Help**: [Help]()
 
-#### Validate an existing payment entry Screen
+#### Validate a paymentEntryScreen object
 * **Description**: Validate the inventory screen object. NOTE: this will just validate the  ``PaymentEntryScreen`` object without saving to the database
 * **Endpoint**: /api/accountsReceivable/paymentEntry/screen/validate
 * **HTTP Method**: ``POST``
