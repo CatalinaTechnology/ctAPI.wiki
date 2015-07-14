@@ -99,6 +99,7 @@ will be set on fields not sent.
 
 
 ### PV Lookups
+PV Lookups are a way to retrieve lists of values used to fill in various fields. Each field in the PV lookup is right wildcarded. Meaning you can put a partial word in and the system will use the left most characters for a partial word search.
 
 #### Retrieve existing ARTran records
 * **Description**: Retrieves existing Invoice and Memo ARTrans records given the batNbr and refNbr, and tranType
