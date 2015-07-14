@@ -112,8 +112,7 @@ The below objects define various payloads used by the customers web service.
 
 
 ### PV Lookups
-The ctAPI web services also allow you to do your typical PV Lookups for certain DynamicsSL fields.
-
+PV Lookups are a way to retrieve lists of values used to fill in various fields. Each field in the PV lookup is right wildcarded. Meaning you can put a partial word in and the system will use the left most characters for a partial word search.
 
 #### Retrieve all currencies in the system
 * **Description**: Retrieves all currencies in the SL system
