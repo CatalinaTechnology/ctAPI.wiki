@@ -51,7 +51,7 @@ The below objects define various payloads used by the customers web service.
 * **Endpoint**: /api/customer/{custID}/shipToAddresses
 * **HTTP Method**: ``GET``
 * **Request PayLoad**:  No Payload
-* **Response PayLoad**: ``SOAddress`` array of addresses matching the custID
+* **Response PayLoad**: ``Address`` array of addresses matching the custID
 * **Online Help**: [Help]()
 * **Action Result**: 200 for success, everything else is an error
 
@@ -62,7 +62,7 @@ The below objects define various payloads used by the customers web service.
 * **Endpoint**: /api/customer/{custID}/shipToAddresses/{shipToID}
 * **HTTP Method**: ``GET``
 * **Request PayLoad**:  No Payload
-* **Response PayLoad**: ``SOAddress`` array of addresses matching the custID and shipToID
+* **Response PayLoad**: ``Address`` array of addresses matching the custID and shipToID
 * **Online Help**: [Help]()
 * **Action Result**: 200 for success, 404 for address not found
 
@@ -72,7 +72,7 @@ The below objects define various payloads used by the customers web service.
 * **Description**: Save a new address for a customer
 * **Endpoint**: /api/customer/{custID}/shipToAddresses
 * **HTTP Method**: ``POST``
-* **Request PayLoad**:  ``SOAddress`` object for the new address to be saved
+* **Request PayLoad**:  ``Address`` object for the new address to be saved
 * **Response PayLoad**: No Payload
 * **Online Help**: [Help]()
 * **Action Result**: 200 for success, everything else is an error
@@ -83,7 +83,7 @@ The below objects define various payloads used by the customers web service.
 * **Description**: Update an existing address for a customer
 * **Endpoint**: /api/customer/{custID}/shipToAddresses
 * **HTTP Method**: ``PUT``
-* **Request PayLoad**:  ``SOAddress`` object for the new address to be saved
+* **Request PayLoad**:  ``Address`` object for the new address to be saved
 * **Response PayLoad**: No Payload
 * **Online Help**: [Help]()
 * **Action Result**: 200 for success, everything else is an error
