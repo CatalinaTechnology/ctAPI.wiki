@@ -69,7 +69,8 @@ Payment Entry requires several steps to create a payment entry:
 * **Online Help**: [Help]()
 
 ### PV Lookups
-The ctAPI web services also allow you to do your typical PV Lookups for certain DynamicsSL fields.
+PV Lookups are a way to retrieve lists of values used to fill in various fields. Each field in the PV lookup is right wildcarded. Meaning you can put a partial word in and the system will use the left most characters for a partial word search.
+
 #### Retrieve projects
 * **Description**: Retrieve all projects matching the partial projectID search.  The projectID is automatically wildcarded on both the left and right of the string you pass.
 * **Endpoint**: /api/accountsReceivable/paymentEntry/pvLookup/projects?projectID={projectID}
