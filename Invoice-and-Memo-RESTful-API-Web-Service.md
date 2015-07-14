@@ -4,8 +4,7 @@
 
 The below objects define various payloads used by the customers web service.
 
-* [ARDoc](https://github.com/CatalinaTechnology/ctAPI/wiki/ARDoc-Payload)
-* [ARScreen](https://github.com/CatalinaTechnology/ctAPI/wiki/AR-Screen-Payload)
+* [InvoiceAndMemo.Screen](https://github.com/CatalinaTechnology/ctAPI/wiki/InvoiceAndMemo.Screen-Payload)
 * [ARTran](https://github.com/CatalinaTechnology/ctAPI/wiki/ARTran-Payload)
 * [Batch](https://github.com/CatalinaTechnology/ctAPI/wiki/AR-Batch-Payload)
 * [Customer](https://github.com/CatalinaTechnology/ctAPI/wiki/Customer-Payload)
