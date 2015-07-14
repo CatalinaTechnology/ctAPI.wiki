@@ -101,26 +101,26 @@ will be set on fields not sent.
 ### PV Lookups
 PV Lookups are a way to retrieve lists of values used to fill in various fields. Each field in the PV lookup is right wildcarded. Meaning you can put a partial word in and the system will use the left most characters for a partial word search.
 
-#### Retrieve existing ARTran records
-* **Description**: Retrieves existing Invoice and Memo ARTrans records given the batNbr and refNbr, and tranType
-* **Endpoint**: /api/invoiceAndMemo/ARTran?batNbr={batNbr}&refnbr={refnbr}&tranType={tranType}
-* **HTTP Method**: ``GET``
-* **Request PayLoad**: No payload
-* **Response PayLoad**: ``ARTran`` array of objects returned
-* **Online Help**: [Help]()
 
 #### Retrieve existing Batches
 * **Description**: Retrieves existing Invoice and Memo Batches given batNbr passed
-* **Endpoint**: /api/invoiceAndMemo/ARTran?batNbr={batNbr}
+* **Endpoint**: /api/invoiceAndMemo/pvLookup/batch?batNbr={batNbr}
 * **HTTP Method**: ``GET``
 * **Request PayLoad**: No payload
 * **Response PayLoad**: ``Batch`` array of objects returned
 * **Online Help**: [Help]()
 
+#### Retrieve existing ARTran records
+* **Description**: Retrieves existing Invoice and Memo ARTrans records given the batNbr and refNbr, and tranType
+* **Endpoint**: /api/invoiceAndMemo/pvLookup/ARTrans?batNbr={batNbr}&refnbr={refnbr}&tranType={tranType}
+* **HTTP Method**: ``GET``
+* **Request PayLoad**: No payload
+* **Response PayLoad**: ``ARTran`` array of objects returned
+* **Online Help**: [Help]()
 
 #### Retrieve existing Customers
 * **Description**: Retrieves existing Invoice and Memo Customers given custID passed
-* **Endpoint**: /api/invoiceAndMemo/ARTran?custID={custID}
+* **Endpoint**: /api/invoiceAndMemo/pvLookup/customers?custID={custID}
 * **HTTP Method**: ``GET``
 * **Request PayLoad**: No payload
 * **Response PayLoad**: ``customer`` array of objects returned
@@ -128,7 +128,7 @@ PV Lookups are a way to retrieve lists of values used to fill in various fields.
 
 #### Retrieve existing Terms
 * **Description**: Retrieves existing Invoice and Memo Terms given termsID passed
-* **Endpoint**: /api/invoiceAndMemo/terms?termsID={termsID}
+* **Endpoint**: /api/invoiceAndMemo/pvLookup/terms?termsID={termsID}
 * **HTTP Method**: ``GET``
 * **Request PayLoad**: No payload
 * **Response PayLoad**: ``Terms`` array of objects returned
@@ -137,7 +137,7 @@ PV Lookups are a way to retrieve lists of values used to fill in various fields.
 
 #### Retrieve existing SalesPeople 
 * **Description**: Retrieves existing Invoice and Memo Salespeople given slsperID passed
-* **Endpoint**: /api/invoiceAndMemo/salesPersons?slsperID={slsperID}
+* **Endpoint**: /api/invoiceAndMemo/pvLookup/salesPersons?slsperID={slsperID}
 * **HTTP Method**: ``GET``
 * **Request PayLoad**: No payload
 * **Response PayLoad**: ``Salesperson`` array of objects returned
@@ -146,7 +146,7 @@ PV Lookups are a way to retrieve lists of values used to fill in various fields.
 
 #### Retrieve existing tasks
 * **Description**: Retrieves existing Invoice and Memo Salespeople given slsperID passed
-* **Endpoint**: /api/invoiceAndMemo/tasks?projectID={projectID}&entityID={entityID}
+* **Endpoint**: /api/invoiceAndMemo/pvLookup/tasks?projectID={projectID}&entityID={entityID}
 * **HTTP Method**: ``GET``
 * **Request PayLoad**: No payload
 * **Response PayLoad**: ``PJPENT`` array of objects returned
@@ -155,7 +155,7 @@ PV Lookups are a way to retrieve lists of values used to fill in various fields.
 
 #### Retrieve existing taxCats
 * **Description**: Retrieves existing Invoice and Memo taxCats given CatId passed
-* **Endpoint**: /api/invoiceAndMemo/taxCats?CatId={CatId}
+* **Endpoint**: /api/invoiceAndMemo/pvLookup/taxCats?CatId={CatId}
 * **HTTP Method**: ``GET``
 * **Request PayLoad**: No payload
 * **Response PayLoad**: ``SlsTaxCat`` array of objects returned
@@ -164,7 +164,7 @@ PV Lookups are a way to retrieve lists of values used to fill in various fields.
 
 #### Retrieve existing taxIDs
 * **Description**: Retrieves existing Invoice and Memo taxCats given CatId passed
-* **Endpoint**: /api/invoiceAndMemo/taxIDs?taxID={taxID}
+* **Endpoint**: /api/invoiceAndMemo/pvLookup/taxIDs?taxID={taxID}
 * **HTTP Method**: ``GET``
 * **Request PayLoad**: No payload
 * **Response PayLoad**: ``SalesTax`` array of objects returned
@@ -174,7 +174,7 @@ PV Lookups are a way to retrieve lists of values used to fill in various fields.
 
 #### Retrieve existing acctXrefs
 * **Description**: Retrieves existing Invoice and Memo acctXrefs given acctpassed
-* **Endpoint**: /api/invoiceAndMemo/acctXrefs?acct={acct}
+* **Endpoint**: /api/invoiceAndMemo/pvLookup/acctXrefs?acct={acct}
 * **HTTP Method**: ``GET``
 * **Request PayLoad**: No payload
 * **Response PayLoad**: ``AcctXref`` array of objects returned
@@ -183,7 +183,7 @@ PV Lookups are a way to retrieve lists of values used to fill in various fields.
 
 #### Retrieve existing subXrefs
 * **Description**: Retrieves existing Invoice and Memo subXrefs given sub
-* **Endpoint**: /api/invoiceAndMemo/subXrefs?sub={sub}
+* **Endpoint**: /api/invoiceAndMemo/pvLookup/subXrefs?sub={sub}
 * **HTTP Method**: ``GET``
 * **Request PayLoad**: No payload
 * **Response PayLoad**: ``SubXref`` array of objects returned
