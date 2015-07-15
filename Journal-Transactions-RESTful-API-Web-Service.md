@@ -1,7 +1,11 @@
 ##Journal Transactions RESTful API Web Service
 
 ### Payloads
-
+* [Batch](https://github.com/CatalinaTechnology/ctAPI/wiki/AR-Batch-Payload)
+* [PJPROJ](https://github.com/CatalinaTechnology/ctAPI/wiki/PJPROJ-Payload)
+* [PJPENT](https://github.com/CatalinaTechnology/ctAPI/wiki/PJPENT-Payload)
+* [AcctXref](https://github.com/CatalinaTechnology/ctAPI/wiki/AcctXref-Payload)
+* [SubXRef](https://github.com/CatalinaTechnology/ctAPI/wiki/SubXref-Payload)
 
 ## Payment Entry
 
