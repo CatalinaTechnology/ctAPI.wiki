@@ -27,4 +27,4 @@ ctAPI has the ability to be accessed via RESTful API calls.  In order to use the
 
 ## Example client code
 * [Accounts Receivable REST Client](https://github.com/CatalinaTechnology/ctAPI/tree/master/REST/Examples/accountsReceivableRESTClient)
- 
+* [Create invoice and memo](https://github.com/CatalinaTechnology/ctAPI/wiki/RESTful-example-of-creating-a-new-Invoice-and-Memo-entry)
