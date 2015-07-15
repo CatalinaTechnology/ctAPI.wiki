@@ -11,10 +11,10 @@ ctAPI has the ability to be accessed via RESTful API calls.  In order to use the
 * [Customers](https://github.com/CatalinaTechnology/ctAPI/wiki/Customers-RESTful-API-Web-Service)
 * [Inventory](https://github.com/CatalinaTechnology/ctDynamicsSL/wiki/Inventory-RESTful-API-Web-Service)
 * [Invoice and Memo](https://github.com/CatalinaTechnology/ctAPI/wiki/Invoice-and-Memo-RESTful-API-Web-Service)
+* [Journal Transactions](https://github.com/CatalinaTechnology/ctAPI/wiki/Journal-Transactions-RESTful-API-Web-Service)
 
 ### Documentation in progress
 * [Accounts Payable](https://github.com/CatalinaTechnology/ctDynamicsSL/wiki/Accounts-Payable-RESTful-API-Web-Service) *Documentation in Process*
-* [Journal Transactions](https://github.com/CatalinaTechnology/ctAPI/wiki/Journal-Transactions-RESTful-API-Web-Service) *Documentation in Process*
 * [Sales Orders](https://github.com/CatalinaTechnology/ctAPI/wiki/Sales-Orders-RESTful-API-Web-Service) *Documentation in Process*
 * [Project Charge Entry](https://github.com/CatalinaTechnology/ctAPI/wiki/Project-Charge-Entry-RESTful-API-Web-Service) *Documentation in Process*
 * [Purchase Orders and PO Receipts](https://github.com/CatalinaTechnology/ctAPI/wiki/Purchasing-RESTful-API-Web-Service) *Documentation in Process*
