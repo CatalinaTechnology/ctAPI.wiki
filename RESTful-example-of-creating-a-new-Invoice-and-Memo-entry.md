@@ -287,4 +287,28 @@ Now that you have overridden key fields in the Batch and ARDoc objects of the sc
 * myARTran:  the individual transaction records of the screen
 
 
+**Adding Notes for batchNote and documentNote**
 
+Notes are defined by the ``SNote`` class.  This looks like the following:
+
+    {
+    }
+
+To update the notes in the screen object, you can do something similar to the example below:
+
+    "batchNote": null,
+    "documentNote": null
+
+**Saving the Screen**
+
+Once you have updated the screen object (along with all of it's child data), you can then save the screen back to Dynamics SL with the following endpoint:
+
+    api/accountsReceivable/invoiceAndMemo/screen
+
+* **HttpMethod**:  ``POST`` if it is a new record and ``PUT`` if it is an existing record
+* **Request PayLoad**: ``InvoiceAndMemo.Screen`` object  (You will post the InvoiceAndMemo.Screen object you modified above.)
+* **Response PayLoad**: ``InvoiceAndMemo.Screen`` object (this will be the returned screen object with all the Dynamics SL defaults loaded
+* **Headers**:
+    * Content-Type: either application/json or application/xml
+    * Accept: either application/json or application/xml
+    * Authorization: your APIKey and Secret Key (see [Prerequisites and Authentication](https://github.com/CatalinaTechnology/ctAPI/wiki/ctAPI-RESTful-Prerequisites-and-Authentication) for more information)
