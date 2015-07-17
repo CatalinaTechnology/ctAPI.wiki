@@ -24,7 +24,16 @@ The below objects define various payloads used by the customers web service.
 * **Request PayLoad**: No Payload
 * **Response PayLoad**: ``Customer`` object returned that matches the custID passed
 * **Online Help**: [Help]()
-* **Action Result**: 200 for sucess, 404 for not found
+* **Action Result**: 200 for success, 404 for not found
+
+#### Retrieve an Customer Queue
+* **Description**: Will retrieve all customers that have changed since the last retrieve
+* **Endpoint**: /api/customer/queue
+* **HTTP Method**: ``GET``
+* **Request PayLoad**: No Payload
+* **Response PayLoad**: ``Customer[]``
+* **Online Help**: [Help]()
+* **Action Result**: 200 for success, anything else is an error
 
 #### Save a new customer
 * **Description**: Saves a new customer
