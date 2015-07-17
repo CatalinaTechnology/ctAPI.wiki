@@ -27,7 +27,7 @@ The below objects define various payloads used by the customers web service.
 * **Online Help**: [Help]()
 * **Action Result**: 200 for success, 404 for not found
 
-#### Retrieve an Customer Queue
+#### Retrieve a Customer Queue
 * **Description**: Will retrieve all customers that have changed since the last retrieve
 * **Endpoint**: /api/customer/queue
 * **HTTP Method**: ``GET``
