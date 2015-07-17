@@ -8,6 +8,7 @@ The below objects define various payloads used by the customers web service.
 * [Customer](https://github.com/CatalinaTechnology/ctAPI/wiki/Customer-Payload)
 * [CustomerEDI](https://github.com/CatalinaTechnology/ctAPI/wiki/CustomerEDI-Payload)
 * [CustContact](https://github.com/CatalinaTechnology/ctAPI/wiki/CustContact-Payload)
+* [CustomerQueueItem](https://github.com/CatalinaTechnology/ctAPI/wiki/CustomerQueueItem-Payload)
 * [Currncy](https://github.com/CatalinaTechnology/ctAPI/wiki/Currncy-Payload)
 * [CustClass](https://github.com/CatalinaTechnology/ctAPI/wiki/CustClass-Payload)
 * [PriceClass](https://github.com/CatalinaTechnology/ctAPI/wiki/PriceClass-payload)
@@ -31,7 +32,7 @@ The below objects define various payloads used by the customers web service.
 * **Endpoint**: /api/customer/queue
 * **HTTP Method**: ``GET``
 * **Request PayLoad**: No Payload
-* **Response PayLoad**: ``Customer[]``
+* **Response PayLoad**: ``CustomerQueueItem[]``
 * **Online Help**: [Help]()
 * **Action Result**: 200 for success, anything else is an error
 
