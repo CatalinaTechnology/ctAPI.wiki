@@ -12,6 +12,7 @@ ctAPI has the ability to be accessed via RESTful API calls.  In order to use the
 * [Inventory](https://github.com/CatalinaTechnology/ctDynamicsSL/wiki/Inventory-RESTful-API-Web-Service)
 * [Invoice and Memo](https://github.com/CatalinaTechnology/ctAPI/wiki/Invoice-and-Memo-RESTful-API-Web-Service)
 * [Journal Transactions](https://github.com/CatalinaTechnology/ctAPI/wiki/Journal-Transactions-RESTful-API-Web-Service)
+* [Shippers](https://github.com/CatalinaTechnology/ctAPI/wiki/Shippers-RESTful-API-Web-Service)
 
 ### Documentation in progress
 * [Accounts Payable](https://github.com/CatalinaTechnology/ctDynamicsSL/wiki/Accounts-Payable-RESTful-API-Web-Service) *Documentation in Process*
